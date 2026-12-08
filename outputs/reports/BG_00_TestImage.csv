@@ -1,0 +1,33 @@
+part_name,mask_pixel_value,status_binary,status_extended,assessable,match_score,p_value,z_score,structure_z,displacement_px,n_regions,visible_area_px,reason
+side_cover,1,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (4333 px in 925 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+box,2,PRESENT,PRESENT,True,0.669,0.0066,12.69,-3.79,29.1,1,2672169,67% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+slanted_plate,3,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (358 px in 262 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+small_washer_2,4,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (700 px in 404 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+small_washer_1,5,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (531 px in 291 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+large_washer_5,6,PRESENT,PRESENT,True,0.762,0.0066,11.79,2.83,22.8,1,13905,76% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+large_washer_4,7,PRESENT,PRESENT,True,0.637,0.0066,11.24,3.31,20.6,1,25289,64% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+large_washer_3,8,PRESENT,PRESENT,True,0.55,0.0066,9.59,3.67,20.0,1,12537,55% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+large_washer_2,9,PRESENT,PRESENT,True,0.781,0.0066,13.31,3.98,12.6,1,17071,78% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+large_washer_1,10,ABSENT,ABSENT,True,0.169,0.0464,2.4,-0.93,31.1,1,23418,outline support 17% is not above chance (p=0.046) and no structure in the footprint
+M10_nuts_5,11,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (291 px in 199 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M10_nuts_4,12,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (211 px in 157 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M10_nuts_3,13,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (199 px in 130 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M10_nuts_2,14,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (72 px in 52 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M10_nuts_1,15,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (105 px in 66 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M8_nuts_3,16,PRESENT,PRESENT,True,0.562,0.0066,5.47,3.02,12.6,1,6480,56% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+M8_nuts_6,17,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (267 px in 156 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M8_nuts_5,18,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (114 px in 93 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M8_nuts_4,19,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (84 px in 69 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M8_nuts_1,20,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (394 px in 256 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+M8_nuts_2,21,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (109 px in 62 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+hex nut style 1 gradeab_iso-7_BRep_1.019,22,ABSENT,UNCERTAIN,True,0.475,0.0066,5.15,5.85,26.7,1,20258,"mixed evidence: support 48%, p=0.007, structure z=5.8"
+hex nut style 1 gradeab_iso-7_BRep_1.020,23,PRESENT,PRESENT,True,0.7,0.0066,7.11,6.4,30.1,1,24811,70% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+hex nut style 1 gradeab_iso-7_BRep_1.021,24,ABSENT,ABSENT,True,0.263,0.0331,2.48,-0.78,36.8,1,30683,outline support 26% is not above chance (p=0.033) and no structure in the footprint
+hex nut style 1 gradeab_iso-7_BRep_1.017,25,PRESENT,PRESENT,True,0.55,0.0066,7.06,7.02,28.4,1,31493,55% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+hex nut style 1 gradeab_iso-7_BRep_1.018,26,PRESENT,PRESENT,True,0.7,0.0066,7.54,4.61,20.6,1,20102,70% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+hex nut style 1 gradeab_iso-7_BRep_1.003,27,PRESENT,PRESENT,True,0.694,0.0066,6.31,8.95,20.0,1,3107,69% of the outline is supported by oriented edges (p=0.007) and the interior has structure
+hex nut style 1 gradeab_iso-7_BRep_1.004,28,ABSENT,NOT_VISIBLE,False,,,,,,0,0,only rendering slivers (18 px in 10 fragments); effectively hidden in this view -> cannot be judged; binary label is a default
+hex nut style 1 gradeab_iso-7_BRep_1.001,29,ABSENT,NOT_VISIBLE,False,,,,,,0,0,not present in the CAD mask (fully hidden in this view) -> cannot be judged; binary label is a default
+hex nut style 1 gradeab_iso-7_BRep_1.002,30,ABSENT,NOT_VISIBLE,False,,,,,,0,0,not present in the CAD mask (fully hidden in this view) -> cannot be judged; binary label is a default
+hex nut style 1 gradeab_iso-7_BRep_1.027,31,ABSENT,NOT_VISIBLE,False,,,,,,0,0,not present in the CAD mask (fully hidden in this view) -> cannot be judged; binary label is a default
+hex nut style 1 gradeab_iso-7_BRep_1.028,32,PRESENT,PRESENT,True,0.556,0.0066,3.61,2.73,16.5,1,5565,56% of the outline is supported by oriented edges (p=0.007) and the interior has structure

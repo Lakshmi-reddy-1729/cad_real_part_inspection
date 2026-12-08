@@ -1,0 +1,80 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/cad_real_part_inspection
+plugins: platformdirs-4.13.0, anyio-4.16.0
+collecting ... collected 65 items
+
+tests/test_data_loader.py::test_missing_file_raises_dataset_error PASSED [  1%]
+tests/test_data_loader.py::test_corrupted_image_raises_dataset_error PASSED [  3%]
+tests/test_data_loader.py::test_empty_file_raises_dataset_error PASSED   [  4%]
+tests/test_data_loader.py::test_rgba_is_composited_over_black PASSED     [  6%]
+tests/test_data_loader.py::test_rgb_mask_uses_channel_with_labels PASSED [  7%]
+tests/test_data_loader.py::test_grayscale_mask_is_returned_unchanged PASSED [  9%]
+tests/test_data_loader.py::test_mapping_layouts[document0] PASSED        [ 10%]
+tests/test_data_loader.py::test_mapping_layouts[document1] PASSED        [ 12%]
+tests/test_data_loader.py::test_mapping_layouts[document2] PASSED        [ 13%]
+tests/test_data_loader.py::test_invalid_json_raises PASSED               [ 15%]
+tests/test_data_loader.py::test_invalid_mapping_content[document0-non-integer] PASSED [ 16%]
+tests/test_data_loader.py::test_invalid_mapping_content[document1-invalid pixel value] PASSED [ 18%]
+tests/test_data_loader.py::test_invalid_mapping_content[document2-without a part name] PASSED [ 20%]
+tests/test_data_loader.py::test_invalid_mapping_content[document3-unrecognised|no parts] PASSED [ 21%]
+tests/test_data_loader.py::test_invalid_mapping_content[text-unrecognised] PASSED [ 23%]
+tests/test_data_loader.py::test_duplicate_pixel_value_warns PASSED       [ 24%]
+tests/test_data_loader.py::test_cad_and_mask_size_mismatch_is_fatal PASSED [ 26%]
+tests/test_data_loader.py::test_real_image_with_other_size_only_warns PASSED [ 27%]
+tests/test_data_loader.py::test_empty_mask_warns PASSED                  [ 29%]
+tests/test_data_loader.py::test_discover_dataset_reports_missing_files PASSED [ 30%]
+tests/test_data_loader.py::test_discover_dataset_finds_all PASSED        [ 32%]
+tests/test_data_loader.py::test_discover_nonexistent_folder PASSED       [ 33%]
+tests/test_mask_processor.py::test_each_part_is_extracted_from_the_mask PASSED [ 35%]
+tests/test_mask_processor.py::test_part_missing_from_mask_is_not_assessable PASSED [ 36%]
+tests/test_mask_processor.py::test_empty_mask_makes_every_part_not_assessable PASSED [ 38%]
+tests/test_mask_processor.py::test_rendering_slivers_are_dropped PASSED  [ 40%]
+tests/test_mask_processor.py::test_small_but_solid_region_is_not_assessable PASSED [ 41%]
+tests/test_mask_processor.py::test_multiple_disconnected_regions_become_separate_instances PASSED [ 43%]
+tests/test_mask_processor.py::test_unknown_pixel_values_are_reported PASSED [ 44%]
+tests/test_mask_processor.py::test_filled_footprint_fills_washer_hole PASSED [ 46%]
+tests/test_mask_processor.py::test_instance_bbox_and_mask_agree PASSED   [ 47%]
+tests/test_mask_processor.py::test_part_colors_are_distinct PASSED       [ 49%]
+tests/test_part_detection.py::test_decide_present PASSED                 [ 50%]
+tests/test_part_detection.py::test_decide_absent PASSED                  [ 52%]
+tests/test_part_detection.py::test_decide_low_support_but_structure_is_uncertain PASSED [ 53%]
+tests/test_part_detection.py::test_decide_high_support_without_structure_is_uncertain PASSED [ 55%]
+tests/test_part_detection.py::test_decide_unreliable_null_is_uncertain PASSED [ 56%]
+tests/test_part_detection.py::test_decide_too_few_null_positions_is_uncertain PASSED [ 58%]
+tests/test_part_detection.py::test_decide_energy_not_required_when_not_applicable PASSED [ 60%]
+tests/test_part_detection.py::test_parts_present_in_real_image_are_detected PASSED [ 61%]
+tests/test_part_detection.py::test_completely_missing_part_is_absent PASSED [ 63%]
+tests/test_part_detection.py::test_all_parts_missing PASSED              [ 64%]
+tests/test_part_detection.py::test_translated_part_is_found_with_displacement PASSED [ 66%]
+tests/test_part_detection.py::test_lighting_change_and_noise_do_not_break_detection PASSED [ 67%]
+tests/test_part_detection.py::test_detection_is_deterministic PASSED     [ 69%]
+tests/test_part_detection.py::test_empty_mask_does_not_crash PASSED      [ 70%]
+tests/test_part_detection.py::test_real_image_of_other_size_is_resized PASSED [ 72%]
+tests/test_part_detection.py::test_unknown_mask_value_is_warned PASSED   [ 73%]
+tests/test_part_detection.py::test_summary_counts_are_consistent PASSED  [ 75%]
+tests/test_part_detection.py::test_evidence_polygons_follow_the_detection PASSED [ 76%]
+tests/test_part_detection.py::test_alpha_is_clamped_to_null_resolution PASSED [ 78%]
+tests/test_registration_reports_viz.py::test_preprocessing_resize_and_contrast PASSED [ 80%]
+tests/test_registration_reports_viz.py::test_registration_recovers_a_translation PASSED [ 81%]
+tests/test_registration_reports_viz.py::test_registration_keeps_identity_when_already_aligned PASSED [ 83%]
+tests/test_registration_reports_viz.py::test_sift_candidate_is_rejected_when_appearance_differs PASSED [ 84%]
+tests/test_registration_reports_viz.py::test_csv_and_json_export_round_trip PASSED [ 86%]
+tests/test_registration_reports_viz.py::test_export_marks_hidden_parts PASSED [ 87%]
+tests/test_registration_reports_viz.py::test_visualisations_render PASSED [ 89%]
+tests/test_registration_reports_viz.py::test_absent_part_is_drawn_red_and_present_green PASSED [ 90%]
+tests/test_sample_dataset.py::test_mask_and_json_are_consistent PASSED   [ 92%]
+tests/test_sample_dataset.py::test_only_visible_parts_are_assessable PASSED [ 93%]
+tests/test_sample_dataset.py::test_complete_reference_has_no_absent_parts PASSED [ 95%]
+tests/test_sample_dataset.py::test_erased_washer_and_bolt_are_absent PASSED [ 96%]
+tests/test_sample_dataset.py::test_displaced_bolt_is_not_reported_absent PASSED [ 98%]
+tests/test_sample_dataset.py::test_scribbled_bolt_head_is_not_confidently_present PASSED [100%]
+
+============================= slowest 5 durations ==============================
+35.71s setup    tests/test_sample_dataset.py::test_only_visible_parts_are_assessable
+1.13s call     tests/test_registration_reports_viz.py::test_visualisations_render
+0.80s call     tests/test_part_detection.py::test_detection_is_deterministic
+0.71s call     tests/test_registration_reports_viz.py::test_registration_recovers_a_translation
+0.44s call     tests/test_part_detection.py::test_evidence_polygons_follow_the_detection
+============================= 65 passed in 44.96s ==============================
